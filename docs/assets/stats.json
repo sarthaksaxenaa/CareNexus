@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T13:38:52.859Z",
+  "updated": "2026-12-07T13:23:28.547Z",
   "tests": {
     "total": 570,
     "failing": 0,
@@ -22,5 +22,5 @@
   },
   "conditions": 50,
   "specialties": 11,
-  "vulnerabilities": 1
+  "vulnerabilities": 2
 }
