@@ -1,29 +1,29 @@
 {
-  "checked": "2026-12-14T19:13:42.788Z",
+  "checked": "2026-12-21T10:35:31.064Z",
   "state": "operational",
   "api": {
     "url": "https://carenexus-api.onrender.com",
     "ok": true,
     "version": "0.6.0",
-    "firstMs": 27273,
-    "p50Ms": 110,
-    "p95Ms": 260,
+    "firstMs": 32263,
+    "p50Ms": 87,
+    "p95Ms": 237,
     "samples": [
-      133,
-      109,
-      110,
-      98,
-      117,
-      108,
-      111,
-      113,
-      94,
-      113,
-      260,
-      108,
-      116,
-      99,
-      92
+      93,
+      91,
+      66,
+      86,
+      95,
+      227,
+      112,
+      86,
+      75,
+      87,
+      85,
+      87,
+      86,
+      237,
+      65
     ]
   },
   "cors": {
@@ -34,6 +34,6 @@
     "url": "https://carenexus-health.vercel.app",
     "ok": true,
     "status": 200,
-    "ms": 244
+    "ms": 243
   }
 }
